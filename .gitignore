@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+artifacts/
+.venv/
+dist/
+*.egg-info/
+report.json
+batch.json
+telemetry.jsonl

@@ -1,0 +1,13 @@
+[project]
+name = "yara-lab"
+version = "1.0.0"
+description = "Custom YARA-subset engine and contained scan lab."
+requires-python = ">=3.11"
+
+authors = [{ name = "Maak" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

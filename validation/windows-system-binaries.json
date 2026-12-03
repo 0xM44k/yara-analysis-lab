@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "rule_names": [
+    "LabBeacon",
+    "MzHeader",
+    "RemoteMemoryImports"
+  ],
+  "files": [
+    {
+      "path": "notepad.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "where.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "findstr.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "cmd.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "attrib.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "hostname.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    },
+    {
+      "path": "ping.exe",
+      "rules": [
+        "MzHeader"
+      ],
+      "quiet": [
+        "LabBeacon",
+        "RemoteMemoryImports"
+      ]
+    }
+  ],
+  "always_quiet": [
+    "LabBeacon",
+    "RemoteMemoryImports"
+  ]
+}
