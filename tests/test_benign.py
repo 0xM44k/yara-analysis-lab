@@ -13,3 +13,4 @@ def test_clean_pe_keeps_the_import_rule_quiet(tmp_path):
     report = scan_files([sample], ROOT / "configs" / "rules.yar", load_config())
     assert report["always_quiet"] == ["LabBeacon", "RemoteMemoryImports"]
     assert report["files"][0]["rules"] == ["MzHeader"]
+    assert report["format_rules"] == ["MzHeader"]

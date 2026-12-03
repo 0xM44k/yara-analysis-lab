@@ -10,6 +10,7 @@ rule LabBeacon {
 rule MzHeader {
   meta:
     description = "DOS header bytes"
+    role = "format"
   strings:
     $mz = { 4D 5A }
   condition:

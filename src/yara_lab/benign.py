@@ -16,6 +16,7 @@ from yara_lab.pe import parse_pe
 def scan_files(paths: list[str | Path], rules_path: str | Path, config: dict[str, Any]) -> dict[str, object]:
     rules = compile_rules(Path(rules_path).read_text(encoding="utf-8"), max_jump=config["yara"]["max_jump"])
     rule_names = [rule.name for rule in rules]
+    format_rules = [rule.name for rule in rules if str(rule.meta.get("role", "")) == "format"]
     rows = []
     for path in paths:
         source = Path(path)
@@ -31,6 +32,7 @@ def scan_files(paths: list[str | Path], rules_path: str | Path, config: dict[str
     return {
         "schema_version": 1,
         "rule_names": rule_names,
+        "format_rules": format_rules,
         "files": rows,
         "always_quiet": [name for name in rule_names if all(name in row["quiet"] for row in rows)],
     }
